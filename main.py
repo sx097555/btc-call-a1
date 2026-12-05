@@ -3,9 +3,10 @@
 
 Entry: a single sharp BTC call, grounded in two verifiable facts from
 Dec 3-4, 2026 — US spot Bitcoin ETFs saw a record $715.6M single-day
-outflow, and BTC fell below its ~$52,800 realized price for the first
-time in over two years. The call: capitulation is in, BTC reclaims
-$48,000 by Dec 12.
+outflow (Dec 3, most since May), and BTC fell below its ~$52,800
+realized price for the first time in over two years, after a record
+$4B of one-day realized losses. The call: capitulation is in, BTC
+reclaims $48,000 by Dec 12.
 """
 
 import os
